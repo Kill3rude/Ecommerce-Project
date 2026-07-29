@@ -1,0 +1,96 @@
+product_id,product_name,category,subcategory,unit_price,cost_price
+1,Wireless Earbuds,Electronics,Mobiles & Accessories,30429.0,24254.1
+2,Fast Charger 65W,Electronics,Mobiles & Accessories,15389.0,12569.11
+3,Phone Case,Electronics,Mobiles & Accessories,13549.0,10657.33
+4,Power Bank 20000mAh,Electronics,Mobiles & Accessories,36769.0,30664.92
+5,Bluetooth Neckband,Electronics,Mobiles & Accessories,20909.0,18028.95
+6,Soundbar,Electronics,Audio,15099.0,11831.24
+7,Bluetooth Speaker,Electronics,Audio,18669.0,15649.26
+8,Over-Ear Headphones,Electronics,Audio,44479.0,36520.85
+9,Home Theatre System,Electronics,Audio,24789.0,21080.82
+10,14-inch Laptop,Electronics,Laptops & Tablets,9099.0,7794.08
+11,Tablet 10-inch,Electronics,Laptops & Tablets,34239.0,28245.5
+12,Laptop Sleeve,Electronics,Laptops & Tablets,34399.0,30118.84
+13,Wireless Mouse,Electronics,Laptops & Tablets,25089.0,19787.17
+14,Smart Bulb,Electronics,Smart Home,20169.0,16462.14
+15,WiFi Smart Plug,Electronics,Smart Home,6179.0,4839.53
+16,Video Doorbell,Electronics,Smart Home,27719.0,24151.13
+17,Smart Speaker,Electronics,Smart Home,7809.0,6511.92
+18,Cotton Shirt,Fashion,Men's Clothing,2949.0,2009.33
+19,Slim Fit Jeans,Fashion,Men's Clothing,4969.0,2571.03
+20,Casual T-Shirt,Fashion,Men's Clothing,2529.0,1710.89
+21,Formal Trousers,Fashion,Men's Clothing,4239.0,2544.78
+22,Kurta Set,Fashion,Women's Clothing,3709.0,2218.82
+23,Cotton Saree,Fashion,Women's Clothing,1669.0,889.67
+24,Denim Jacket,Fashion,Women's Clothing,4919.0,3203.52
+25,Maxi Dress,Fashion,Women's Clothing,2939.0,1831.83
+26,Running Shoes,Fashion,Footwear,4649.0,2781.74
+27,Casual Sneakers,Fashion,Footwear,4449.0,2345.49
+28,Leather Sandals,Fashion,Footwear,1679.0,910.02
+29,Formal Shoes,Fashion,Footwear,2319.0,1190.0
+30,Analog Watch,Fashion,Watches & Bags,2739.0,1467.8
+31,Laptop Backpack,Fashion,Watches & Bags,1709.0,1094.25
+32,Leather Wallet,Fashion,Watches & Bags,3109.0,1555.18
+33,Tote Bag,Fashion,Watches & Bags,2659.0,1782.28
+34,Non-Stick Pan Set,Home & Kitchen,Cookware,7149.0,5349.11
+35,Pressure Cooker,Home & Kitchen,Cookware,7319.0,5258.6
+36,Steel Cookware Set,Home & Kitchen,Cookware,6089.0,4577.3
+37,Induction Tawa,Home & Kitchen,Cookware,2699.0,1876.82
+38,Wall Clock,Home & Kitchen,Home Decor,7569.0,5790.02
+39,Photo Frame Set,Home & Kitchen,Home Decor,10159.0,8060.69
+40,Table Lamp,Home & Kitchen,Home Decor,9769.0,6781.79
+41,Wall Art Canvas,Home & Kitchen,Home Decor,10609.0,7872.81
+42,Mixer Grinder,Home & Kitchen,Appliances,8739.0,5915.32
+43,Electric Kettle,Home & Kitchen,Appliances,12769.0,9266.47
+44,Air Fryer,Home & Kitchen,Appliances,779.0,564.51
+45,Room Heater,Home & Kitchen,Appliances,7799.0,5221.78
+46,Bedsheet Set,Home & Kitchen,Furnishing,11409.0,8373.68
+47,Cushion Covers,Home & Kitchen,Furnishing,6989.0,5112.18
+48,Curtain Set,Home & Kitchen,Furnishing,9479.0,7000.27
+49,Door Mat,Home & Kitchen,Furnishing,8619.0,6695.63
+50,Face Wash,Beauty & Personal Care,Skincare,1259.0,574.3
+51,Moisturizer,Beauty & Personal Care,Skincare,949.0,485.37
+52,Sunscreen SPF50,Beauty & Personal Care,Skincare,1689.0,810.12
+53,Vitamin C Serum,Beauty & Personal Care,Skincare,2159.0,1032.29
+54,Shampoo 340ml,Beauty & Personal Care,Haircare,1049.0,615.41
+55,Hair Oil,Beauty & Personal Care,Haircare,1849.0,921.02
+56,Hair Serum,Beauty & Personal Care,Haircare,2209.0,1419.99
+57,Conditioner,Beauty & Personal Care,Haircare,319.0,167.08
+58,Matte Lipstick,Beauty & Personal Care,Makeup,2319.0,1044.74
+59,Compact Powder,Beauty & Personal Care,Makeup,1909.0,1075.16
+60,Kajal Pack of 3,Beauty & Personal Care,Makeup,389.0,203.54
+61,Makeup Kit,Beauty & Personal Care,Makeup,2209.0,1239.83
+62,Trimmer,Beauty & Personal Care,Grooming,1789.0,839.6
+63,Electric Shaver,Beauty & Personal Care,Grooming,269.0,132.02
+64,Grooming Kit,Beauty & Personal Care,Grooming,849.0,488.2
+65,Perfume 100ml,Beauty & Personal Care,Grooming,499.0,271.34
+66,Yoga Mat,Sports & Fitness,Fitness Equipment,5209.0,3287.51
+67,Resistance Bands Set,Sports & Fitness,Fitness Equipment,1749.0,1291.03
+68,Dumbbell Set 10kg,Sports & Fitness,Fitness Equipment,7879.0,5176.85
+69,Skipping Rope,Sports & Fitness,Fitness Equipment,2369.0,1452.38
+70,Track Pants,Sports & Fitness,Activewear,1509.0,1027.37
+71,Sports T-Shirt,Sports & Fitness,Activewear,2479.0,1764.31
+72,Running Shorts,Sports & Fitness,Activewear,339.0,213.33
+73,Sports Bra,Sports & Fitness,Activewear,8139.0,5276.99
+74,Trekking Backpack,Sports & Fitness,Outdoor,1639.0,1120.65
+75,Water Bottle 1L,Sports & Fitness,Outdoor,3279.0,2170.25
+76,Camping Tent,Sports & Fitness,Outdoor,5849.0,4014.48
+77,Cycling Helmet,Sports & Fitness,Outdoor,2449.0,1526.23
+78,Whey Protein 1kg,Sports & Fitness,Nutrition,1999.0,1383.9
+79,Multivitamin Tablets,Sports & Fitness,Nutrition,4489.0,3207.03
+80,Energy Bars Pack,Sports & Fitness,Nutrition,5259.0,3490.81
+81,BCAA Powder,Sports & Fitness,Nutrition,8949.0,6315.45
+82,Mystery Novel,Books,Fiction,989.0,775.55
+83,Bestseller Thriller,Books,Fiction,389.0,308.64
+84,Short Story Collection,Books,Fiction,739.0,573.12
+85,Fantasy Novel,Books,Fiction,199.0,157.08
+86,Self-Help Book,Books,Non-Fiction,579.0,439.8
+87,Biography,Books,Non-Fiction,399.0,307.28
+88,Business Strategy Book,Books,Non-Fiction,679.0,553.23
+89,History Book,Books,Non-Fiction,699.0,550.75
+90,Picture Book Set,Books,Children's,739.0,574.87
+91,Activity Book,Books,Children's,719.0,550.87
+92,Bedtime Stories Collection,Books,Children's,689.0,523.41
+93,Competitive Exam Guide,Books,Academic,709.0,580.75
+94,Reference Textbook,Books,Academic,529.0,418.99
+95,Practice Workbook,Books,Academic,779.0,655.13
