@@ -11,7 +11,7 @@ interactive Power BI dashboard.
 
 ### Overview
 
-![Overview](Overview.png)
+![Overview](Page1.png)
 
 Core KPIs (Net Revenue, Orders, AOV, Return Rate, Active Customers), monthly
 revenue trend, category mix, order status breakdown, and revenue by state —
@@ -27,7 +27,7 @@ method mix.
 
 ### Cohort Retention
 
-![Cohort Retention](cohort.png)
+![Cohort Retention](Page3.png)
 
 A month-by-month retention heatmap tracking what % of each month's new
 customers were still buying N months later, plus an averaged retention curve
