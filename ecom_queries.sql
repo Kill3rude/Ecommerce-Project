@@ -73,7 +73,6 @@ SELECT `year_month`, Revenue,
 FROM T;
 
 -- Q4) For each month, show what % of that month's total revenue came from each product category
--- was earlier creating only 1 cte and then was confused how to join. now took 2 ctes and then understood the joining
 WITH monthly AS (SELECT DATE_FORMAT(order_date, '%Y-%m') AS `year_month`,	
 		ROUND(SUM(quantity * oi.unit_price * (100 - discount_pct)/100), 2) AS Revenue_month
 FROM orders o 
@@ -94,14 +93,6 @@ JOIN monthly m ON m.`year_month` = c.`year_month`
 ORDER BY `year_month`, cat_pct_total DESC;
 
 -- Q5) products above the category average
-SELECT  category, product_name, unit_price
-FROM products p
-Where unit_price >= (SELECT AVG(unit_price) 
-FROM products p2
-where p2.category = p.category)
-ORDER BY unit_price DESC;
-
--- better method
 SELECT product_id, product_name, category, unit_price, (SELECT ROUND(AVG(p1.unit_price), 2) FROM products p1 WHERE p1.category = p.category) AS category_avg
 FROM products p
 WHERE unit_price > (SELECT AVG(unit_price)
