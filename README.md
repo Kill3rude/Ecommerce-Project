@@ -38,8 +38,7 @@ across all cohorts and cohort size context.
 ## What This Project Covers
 
 - **SQL analysis** — CTEs, window functions (`RANK`, `LAG`/`LEAD`, running
-  totals, moving averages), self-joins and
-  CASE-based bucketing.
+  totals, moving averages), self-joins and CASE-based bucketing.
 - **A MySQL `VIEW` for cohort retention** — computed directly in the database
   rather than in DAX, since the month-by-month cohort math is far cleaner to
   express in SQL than to replicate with DAX's row-context workarounds.
@@ -76,10 +75,9 @@ across all cohorts and cohort size context.
 
 | File/Folder | Description |
 |---|---|
-| `sql/practice_queries.sql` | Full set of SQL analysis queries |
-| `sql/cohort_retention_view.sql` | MySQL `VIEW` powering the retention heatmap |
+| `ecom_queries.sql` | Full set of SQL analysis queries |
 | `data/` | Source CSVs (customers, products, orders and order_items) |
-| `powerbi/` | The complete Power BI project which includes the dashboard as well as the DAX measures |
+| `ecom_project.pbix/` | The complete Power BI project which includes the dashboard as well as the DAX measures |
 
 ## Data Note
 
